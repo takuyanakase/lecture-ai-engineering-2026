@@ -8,14 +8,10 @@
 - STEP 2 の [tool call]：`[tool call]   glossary_search_glossary({'query': '3レベル'})`
 - STEP 3 の [tool call]：
   - `[tool call]   fetch_fetch({'url': 'https://modelcontextprotocol.io/'})`
-  - `[tool call]   glossary_search_glossary({'query': 'MCP'})`
 - STEP 4 の [tool call]：
-  - `[tool call]   aws_aws___search_documentation({'search_phrase': 'Amazon S3 バージョニング 概要'})`
-  ```text
-  [tool call]   aws_aws___search_documentation({'search_phrase': 'What is S3 Versioning Amazon Simple Storage Service'}
-  )
-  ```
-- 気づき・疑問：質問の内容に応じて使われるツールが変わり、1回の質問で複数のツールが呼ばれることもあると分かった。MCPのツール名にはサーバー名が付いている。
+  - `[tool call]   aws_aws___search_documentation({'search_phrase': 'Amazon S3 バージョニング 概要'})`  
+  - `[tool call]   aws_aws___search_documentation({'search_phrase': '"What is versioning" Amazon S3'})`  
+ - 気づき・疑問：質問の内容に応じて使われるツールが変わり、1回の質問で複数のツールが呼ばれることもあると分かった。また、MCPのツール名にはサーバー名が付いている。
 
 ## 宿題
 
